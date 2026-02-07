@@ -1,0 +1,4 @@
+test@gmail.com
+user@no_such_domain_1234567890.com
+user@nonexistent-domain-hopefully-xyz987123.com
+info@example.com

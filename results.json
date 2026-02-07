@@ -1,0 +1,38 @@
+[
+  {
+    "email": "test@gmail.com",
+    "status": "домен валиден",
+    "domain": "gmail.com",
+    "mx_status": "MX ok",
+    "smtp_status": "smtp rejected",
+    "mx_host_used": "gmail-smtp-in.l.google.com",
+    "details": "mx=gmail-smtp-in.l.google.com; rejected (550)"
+  },
+  {
+    "email": "user@no_such_domain_1234567890.com",
+    "status": "домен отсутствует",
+    "domain": "no_such_domain_1234567890.com",
+    "mx_status": "MX отсутствуют или некорректны",
+    "smtp_status": "smtp unknown",
+    "mx_host_used": "",
+    "details": "NXDOMAIN/does not resolve"
+  },
+  {
+    "email": "user@nonexistent-domain-hopefully-xyz987123.com",
+    "status": "домен отсутствует",
+    "domain": "nonexistent-domain-hopefully-xyz987123.com",
+    "mx_status": "MX отсутствуют или некорректны",
+    "smtp_status": "smtp unknown",
+    "mx_host_used": "",
+    "details": "NXDOMAIN/does not resolve"
+  },
+  {
+    "email": "info@example.com",
+    "status": "MX-записи отсутствуют или некорректны",
+    "domain": "example.com",
+    "mx_status": "MX отсутствуют или некорректны",
+    "smtp_status": "smtp unknown",
+    "mx_host_used": "",
+    "details": "no MX records (including possible Null MX)"
+  }
+]
